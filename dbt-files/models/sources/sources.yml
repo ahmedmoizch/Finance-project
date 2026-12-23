@@ -1,0 +1,9 @@
+version: 2
+
+sources:
+  - name: crypto_silver
+    database: finance
+    schema: silver
+    tables:
+      - name: crypto
+        description: "crypto table"
