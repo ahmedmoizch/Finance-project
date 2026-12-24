@@ -14,3 +14,6 @@ def test_dbt_project_exists():
 
 def test_flask_app_exists():
     assert (ROOT / "app/main.py").exists()
+
+def test_flask_apps_exists():
+    assert (ROOT / "apps/mains.py").exists()
