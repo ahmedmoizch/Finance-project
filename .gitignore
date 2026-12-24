@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.env
+venv/
+.venv/
+dbt-files/target/
+dbt-files/logs/
+dbt-files/dbt_packages/
+profiles.yml
