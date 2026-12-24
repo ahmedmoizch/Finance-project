@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Holdings - FinanceHub</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <header id="head_bar">
+        <div id="logo">
+            <span style="color: #3b82f6; font-weight: 700; font-size: 20px;">FinanceHub</span>
+        </div>
+        <nav style="display: flex; gap: 0; margin-left: auto; margin-right: 0;">
+            <div id="head_home" class="headings">Home</div>
+            <div id="head_myportfolio" class="headings active">My Portfolio</div>
+            <div id="head_psx" class="headings">PSX</div>
+            <div id="head_commodity" class="headings">Commodities</div>
+            <div id="head_crypto" class="headings">Crypto</div>
+            <div id="head_my_account" class="headings">My Account</div>
+            <div id="head_login" class="headings">Login</div>
+        </nav>
+    </header>
+
+    <main class="page-wrapper">
+        <div class="container">
+
+            <!-- Holdings Table Section -->
+            <div class="content-section" style="margin-top: 2rem;">
+                <h2>Your Holdings</h2>
+                <p style="margin-bottom: 1.5rem; color: #6b7280;">Track your current portfolio positions</p>
+
+                {% if data %}
+                <div style="overflow-x: auto;">
+                    <table class="table-striped">
+                        <thead>
+                            <tr>
+                                {% for column in heads %}
+                                <th>{{ column }}</th>
+                                {% endfor %}
+                            </tr>
+                        </thead>
+                        <tbody>
+                            {% for row in data %}
+                            <tr>
+                                {% for item in row %}
+                                <td>{{ item }}</td>
+                                {% endfor %}
+                            </tr>
+                            {% endfor %}
+                        </tbody>
+                    </table>
+                </div>
+                {% else %}
+                <div class="alert alert-info">
+                    📭 No holdings yet. Add your first asset to get started!
+                </div>
+                {% endif %}
+            </div>
+        </div>
+    </main>
+
+    <script src="/static/script.js"></script>
+</body>
+</html>

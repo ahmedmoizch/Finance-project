@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register - FinanceHub</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <header id="head_bar">
+        <div id="logo">
+            <span style="color: #3b82f6; font-weight: 700; font-size: 20px;">FinanceHub</span>
+        </div>
+        <nav style="display: flex; gap: 0; margin-left: auto; margin-right: 0;">
+            <div id="head_home" class="headings">Home</div>
+            <div id="head_myportfolio" class="headings">My Portfolio</div>
+            <div id="head_psx" class="headings">PSX</div>
+            <div id="head_commodity" class="headings">Commodities</div>
+            <div id="head_crypto" class="headings">Crypto</div>
+            <div id="head_my_account" class="headings">My Account</div>
+            <div id="head_login" class="headings">Login</div>
+        </nav>
+    </header>
+
+    <main class="page-wrapper">
+        <div class="auth-form">
+            <h2 class="form-title">Create Account</h2>
+            <p class="form-subtitle">Join FinanceHub to start tracking your investments</p>
+
+            <form method="POST" action="/register">
+                <div class="form-group">
+                    <label for="register_name">Full Name</label>
+                    <input type="text" id="register_name" name="full_name" placeholder="John Doe" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="register_email">Email Address</label>
+                    <input type="email" id="register_email" name="email" placeholder="your@email.com" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="register_password">Password</label>
+                    <input type="password" id="register_password" name="password" placeholder="••••••••" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="register_confirm">Confirm Password</label>
+                    <input type="password" id="register_confirm" name="confirm_password" placeholder="••••••••" required>
+                </div>
+
+                <button type="submit" class="btn btn-primary" style="width: 100%; margin-top: 1rem;">
+                    Create Account
+                </button>
+            </form>
+
+            <div class="form-footer">
+                Already have an account? <a href="/login">Sign in here</a>
+            </div>
+        </div>
+    </main>
+
+    <script src="/static/script.js"></script>
+</body>
+</html>
